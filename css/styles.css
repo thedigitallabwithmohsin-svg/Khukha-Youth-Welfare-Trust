@@ -415,5 +415,69 @@ footer {
     .whatsapp-float img {
         width: 30px;
         height: 30px;
-    }
+}
+
+/* Leadership Contact Info Block */
+.contact-info-block {
+    background-color: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 600px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info-block h3 {
+    color: var(--primary-green);
+    margin-top: 0;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-person {
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+
+.contact-person:last-child {
+    margin-bottom: 0;
+}
+
+.contact-person h4 {
+    margin: 0 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4a5568;
+    font-size: 1.1rem;
+}
+
+.contact-person p {
+    margin: 0;
+    color: #718096;
+}
+
+.contact-person a {
+    color: var(--secondary-green);
+    font-weight: 600;
+}
+
+.contact-person a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    background-color: var(--mint);
+    color: var(--primary-green);
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
